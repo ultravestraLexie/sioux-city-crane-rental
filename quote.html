@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Free Crane Rental Quote — Sioux City &amp; Siouxland</title>
+<meta name="description" content="Request a free, no-obligation crane rental quote for Sioux City, South Sioux City, Dakota City, Sergeant Bluff, and North Sioux City. Tell us the load, the reach, and the date.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="topbar">Serving Siouxland — Sioux City · South Sioux City · Dakota City · Sergeant Bluff · North Sioux City</div>
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">
+      <span class="name">Sioux City Crane Rental</span><br>
+      <span class="tag">Crane Rental Guide &amp; Quote Service</span>
+    </a>
+    <nav class="main">
+      <a href="cost-guide.html">Costs</a>
+      <a href="process.html">How It Works</a>
+      <a href="crane-types.html">Crane Types</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <!-- PLACEHOLDER: the call-tracking number will replace this slot before launch. No number is shown until a real one exists. -->
+    <span class="phone-slot">[phone number coming soon]</span>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="eyebrow">Free Quote</p>
+  <h1>Request your free crane rental quote</h1>
+  <p class="lede">Two minutes of details gets you a straight answer: which crane your lift needs, which cost range it falls into, and how far ahead it should be booked. No cost, no obligation.</p>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="quote-box">
+      <!--
+        FORM WIRING (local build):
+        - Posts to /api/quote on the local server (server.py, in this project),
+          which appends each submission to data/leads.csv and data/leads.jsonl.
+        - No external form service is used and nothing is sent anywhere.
+        - EMAIL FALLBACK: when a real contact inbox exists, add a fallback link
+          under the form:
+          <a href="mailto:INBOX?subject=Crane quote request&body=...">Email your request instead</a>
+          Do not publish an address until one actually exists.
+      -->
+      <form class="quote" action="/api/quote" method="post">
+        <div><label for="q-name">Your name</label><input id="q-name" name="name" type="text" required autocomplete="name"></div>
+        <div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" required autocomplete="tel"></div>
+        <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+        <div><label for="q-town">Job location</label>
+          <select id="q-town" name="town">
+            <option>Sioux City</option><option>South Sioux City</option><option>Dakota City</option>
+            <option>Sergeant Bluff</option><option>North Sioux City</option>
+            <option>Other Siouxland</option>
+          </select></div>
+        <div class="full"><label for="q-type">What kind of lift is it?</label>
+          <select id="q-type" name="need">
+            <option>Plant or machinery move</option>
+            <option>Construction lift — steel, precast, trusses</option>
+            <option>HVAC / rooftop unit set</option>
+            <option>Sign, tank, or generator set</option>
+            <option>Wind or farm work</option>
+            <option>Not sure — help me size the crane</option>
+          </select></div>
+        <div class="full"><label for="q-msg">Tell us about the lift</label>
+          <textarea id="q-msg" name="message" rows="5" placeholder="What is being lifted and what it weighs, how high and how far it must be set, ground conditions at the site, and your target date."></textarea></div>
+        <div class="full"><button class="btn gold" type="submit">Request My Free Quote</button></div>
+      </form>
+      <p class="small" style="margin-top:14px">The three facts that make a quote real: the load's true weight, the radius (distance from crane to set point), and the date. Include what you know — we will tell you what else is needed.</p>
+    </div>
+
+    <h2 style="margin-top:40px">What happens after you send it</h2>
+    <ol class="steps">
+      <li><h3>We read the lift details</h3><p>Load, weight, height, radius, site, and date — including whether the weight is documented or still to be confirmed.</p></li>
+      <li><h3>You get a straight range</h3><p>Which crane class your lift most likely needs — boom truck ($750–$2,400/day) or all-terrain ($2,400–$6,200/day) — and what would settle the final quote.</p></li>
+      <li><h3>The date gets protected</h3><p>Because cranes mobilize into Siouxland from hours away, the quote comes with a booking recommendation so the machine is reserved before your date fills.</p></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Sioux City Crane Rental</h3>
+        <p>A local guide and quote service for crane rental in Sioux City and Siouxland. We are not a crane operator and we do not own cranes — lifts are performed by established crane companies with certified operators.</p>
+      </div>
+      <div>
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="cost-guide.html">Crane rental cost guide</a></li>
+          <li><a href="process.html">How crane rental works</a></li>
+          <li><a href="crane-types.html">Crane types explained</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Service areas</h3>
+        <ul>
+          <li><a href="sioux-city.html">Sioux City, IA</a></li>
+          <li><a href="south-sioux-city.html">South Sioux City, NE</a></li>
+          <li><a href="dakota-city.html">Dakota City, NE</a></li>
+          <li><a href="sergeant-bluff.html">Sergeant Bluff, IA</a></li>
+          <li><a href="north-sioux-city.html">North Sioux City, SD</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Get started</h3>
+        <p>Quotes are free and carry no obligation. Tell us the load, the reach, and the date — we will tell you which crane fits and what range to expect.</p>
+        <p><a href="quote.html">Request a quote →</a></p>
+      </div>
+    </div>
+    <p class="foot-fine">Your details are used only to respond to your quote request. This site is an information and quote-request service, not a crane company.</p>
+  </div>
+</footer>
+
+<script>
+/* Preselect the town when arriving from a service-area page (?town=Dakota%20City etc.) */
+(function(){
+  var t = new URLSearchParams(location.search).get('town');
+  if(!t) return;
+  var sel = document.getElementById('q-town');
+  for(var i=0;i<sel.options.length;i++){
+    if(sel.options[i].text.toLowerCase() === t.toLowerCase()){ sel.selectedIndex = i; break; }
+  }
+})();
+</script>
+</body>
+</html>
