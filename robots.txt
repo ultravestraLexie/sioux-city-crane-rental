@@ -1,1 +1,3 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwpTaXRlbWFwOiBodHRwczovL3Npb3V4Y2l0eWNyYW5lcmVudGFsLmNvbS9zaXRlbWFwLnhtbAo=
+User-agent: *
+Allow: /
+Sitemap: https://siouxcitycranerental.com/sitemap.xml
