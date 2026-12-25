@@ -36,16 +36,12 @@
   <div class="wrap">
     <div class="quote-box">
       <!--
-        FORM WIRING (local build):
-        - Posts to /api/quote on the local server (server.py, in this project),
-          which appends each submission to data/leads.csv and data/leads.jsonl.
-        - No external form service is used and nothing is sent anywhere.
-        - EMAIL FALLBACK: when a real contact inbox exists, add a fallback link
-          under the form:
-          <a href="mailto:INBOX?subject=Crane quote request&body=...">Email your request instead</a>
-          Do not publish an address until one actually exists.
+        FORM WIRING: posts to FormSubmit, which emails each submission to
+        ultravestraacademy@gmail.com (same endpoint as the other lead doors).
+        Wired 2026-12-25 — the old /api/quote action only worked on the local
+        server and delivered nothing on GitHub Pages.
       -->
-      <form class="quote" action="/api/quote" method="post">
+      <form class="quote" action="https://formsubmit.co/ultravestraacademy@gmail.com" method="post"><input type="hidden" name="_next" value="https://siouxcitycranerental.com/thanks.html"><input type="hidden" name="_subject" value="New crane lead — Sioux City Crane Rental"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="true">
         <div><label for="q-name">Your name</label><input id="q-name" name="name" type="text" required autocomplete="name"></div>
         <div><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" required autocomplete="tel"></div>
         <div><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
